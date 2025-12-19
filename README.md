@@ -1538,6 +1538,15 @@ Este código é um **convite à exploração**. Cada linha contém não apenas i
 
 ---
 
-*Este README foi gerado em 15 de Janeiro de 2024*  
 *Última atualização do código: Versão 1.0.0-pura*  
 *"As fronteiras da mente são as fronteiras do universo."*
+
+___________________________________________________________________###__________________________
+
+https://renan21002200.wixsite.com/renansantoscyberseo
+
+https://counterintelligencecoursescybernetics.wordpress.com/
+
+https://cyberwarfarecounterintelligence.wordpress.com/
+
+https://darkstrikaptevilcorpcounterintelligency.wordpress.com/
